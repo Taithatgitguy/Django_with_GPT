@@ -1,4 +1,0 @@
-superuser info:
-taiho is username
-password is:test
-secret key: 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
